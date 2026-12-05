@@ -1,0 +1,25 @@
+customer_id,customer_name,industry,region,payment_terms_days,risk_band
+C001,Banyan Commerce Pvt Ltd,Manufacturing,West,30,Low
+C002,Harborline Logistics,Education,North,30,Medium
+C003,Verdant Health Services,Logistics,East,45,Medium
+C004,Aster Mobility,Fintech,South,60,High
+C005,Lumina Retail Group,Real Estate,West,15,Low
+C006,NovaAgri Foods,Healthcare,North,30,Low
+C007,Tidewater Textiles,Hospitality,East,30,Medium
+C008,MetroBuild Projects,Retail,South,45,Medium
+C009,Orbit Learning,Manufacturing,West,60,High
+C010,Granite Finance Services,Education,North,15,Low
+C011,Sunrise Manufacturing,Logistics,East,30,Low
+C012,SilverOak Properties,Fintech,South,30,Medium
+C013,BlueFin Technologies,Real Estate,West,45,Medium
+C014,Highland Hospitality,Healthcare,North,60,High
+C015,Keystone Automotive,Hospitality,East,15,Low
+C016,Mosaic Pharmacies,Retail,South,30,Low
+C017,NorthPeak Energy,Manufacturing,West,30,Medium
+C018,Saffron Distribution,Education,North,45,Medium
+C019,Cobalt Aviation Services,Logistics,East,60,High
+C020,Riverbend Clinics,Fintech,South,15,Low
+C021,Marigold Foods,Real Estate,West,30,Low
+C022,Vistara Packaging,Healthcare,North,30,Medium
+C023,Zenith Appliances,Hospitality,East,45,Medium
+C024,Pinebridge Consulting,Retail,South,60,High

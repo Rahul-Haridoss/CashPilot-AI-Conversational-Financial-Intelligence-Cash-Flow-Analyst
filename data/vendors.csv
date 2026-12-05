@@ -1,0 +1,13 @@
+vendor_id,vendor_name,category,cost_type,payment_terms_days
+V001,PixelForge Delivery Partners,Subcontractor Delivery,direct,30
+V002,DataSpan Technical Consultants,Subcontractor Delivery,direct,30
+V003,CloudPeak Engineering,Subcontractor Delivery,direct,45
+V004,Vertex QA Services,Subcontractor Delivery,direct,30
+V005,BlueOcean Contract Staffing,Subcontractor Delivery,direct,15
+V006,Orion UX Studio,Subcontractor Delivery,direct,30
+V007,Prism Software Licences,Software Subscriptions,overhead,30
+V008,Aqua Office Facilities,Office Services,overhead,15
+V009,SecureNet Cyber Consulting,Software Subscriptions,overhead,30
+V010,BrightPath Legal Services,Professional Fees,overhead,30
+V011,Echo Talent Partners,Recruitment,overhead,30
+V012,Atlas Training Services,Training,overhead,30

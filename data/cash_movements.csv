@@ -1,0 +1,152 @@
+movement_id,movement_date,category,description,direction,profit_treatment,amount_inr
+M00001,2024-11-27,Payroll,Payroll - Nov 2024,OUT,operating_expense,928980.67
+M00002,2024-11-05,Rent,Rent - Nov 2024,OUT,operating_expense,175000.00
+M00003,2024-11-12,Cloud services,Cloud services - Nov 2024,OUT,operating_expense,112002.68
+M00004,2024-11-18,Marketing,Marketing - Nov 2024,OUT,operating_expense,91944.17
+M00005,2024-11-16,Utilities,Utilities - Nov 2024,OUT,operating_expense,26516.80
+M00006,2024-11-24,Tax prepayment,Tax prepayment - Nov 2024,OUT,other_cash,65000.00
+M00007,2024-12-27,Payroll,Payroll - Dec 2024,OUT,operating_expense,958626.89
+M00008,2024-12-05,Rent,Rent - Dec 2024,OUT,operating_expense,175000.00
+M00009,2024-12-12,Cloud services,Cloud services - Dec 2024,OUT,operating_expense,119890.02
+M00010,2024-12-18,Marketing,Marketing - Dec 2024,OUT,operating_expense,82085.34
+M00011,2024-12-16,Utilities,Utilities - Dec 2024,OUT,operating_expense,30579.47
+M00012,2024-12-24,Tax prepayment,Tax prepayment - Dec 2024,OUT,other_cash,65000.00
+M00013,2025-01-27,Payroll,Payroll - Jan 2025,OUT,operating_expense,950814.16
+M00014,2025-01-05,Rent,Rent - Jan 2025,OUT,operating_expense,175000.00
+M00015,2025-01-12,Cloud services,Cloud services - Jan 2025,OUT,operating_expense,113969.82
+M00016,2025-01-18,Marketing,Marketing - Jan 2025,OUT,operating_expense,89146.18
+M00017,2025-01-16,Utilities,Utilities - Jan 2025,OUT,operating_expense,27606.84
+M00018,2025-01-24,Tax prepayment,Tax prepayment - Jan 2025,OUT,other_cash,65000.00
+M00019,2025-02-27,Payroll,Payroll - Feb 2025,OUT,operating_expense,977292.93
+M00020,2025-02-05,Rent,Rent - Feb 2025,OUT,operating_expense,175000.00
+M00021,2025-02-12,Cloud services,Cloud services - Feb 2025,OUT,operating_expense,120206.91
+M00022,2025-02-18,Marketing,Marketing - Feb 2025,OUT,operating_expense,92229.07
+M00023,2025-02-16,Utilities,Utilities - Feb 2025,OUT,operating_expense,28754.91
+M00024,2025-02-24,Tax prepayment,Tax prepayment - Feb 2025,OUT,other_cash,65000.00
+M00025,2025-03-27,Payroll,Payroll - Mar 2025,OUT,operating_expense,994647.44
+M00026,2025-03-05,Rent,Rent - Mar 2025,OUT,operating_expense,175000.00
+M00027,2025-03-12,Cloud services,Cloud services - Mar 2025,OUT,operating_expense,132736.70
+M00028,2025-03-18,Marketing,Marketing - Mar 2025,OUT,operating_expense,93078.31
+M00029,2025-03-16,Utilities,Utilities - Mar 2025,OUT,operating_expense,33175.86
+M00030,2025-03-24,Tax prepayment,Tax prepayment - Mar 2025,OUT,other_cash,65000.00
+M00031,2025-04-27,Payroll,Payroll - Apr 2025,OUT,operating_expense,1014118.63
+M00032,2025-04-05,Rent,Rent - Apr 2025,OUT,operating_expense,175000.00
+M00033,2025-04-12,Cloud services,Cloud services - Apr 2025,OUT,operating_expense,126478.56
+M00034,2025-04-18,Marketing,Marketing - Apr 2025,OUT,operating_expense,98651.94
+M00035,2025-04-16,Utilities,Utilities - Apr 2025,OUT,operating_expense,33453.87
+M00036,2025-04-24,Tax prepayment,Tax prepayment - Apr 2025,OUT,other_cash,65000.00
+M00037,2025-04-06,Loan proceeds,Loan proceeds - Apr 2025,IN,financing,1600000.00
+M00038,2025-05-27,Payroll,Payroll - May 2025,OUT,operating_expense,1020354.00
+M00039,2025-05-05,Rent,Rent - May 2025,OUT,operating_expense,175000.00
+M00040,2025-05-12,Cloud services,Cloud services - May 2025,OUT,operating_expense,136593.80
+M00041,2025-05-18,Marketing,Marketing - May 2025,OUT,operating_expense,98520.17
+M00042,2025-05-16,Utilities,Utilities - May 2025,OUT,operating_expense,35027.04
+M00043,2025-05-24,Tax prepayment,Tax prepayment - May 2025,OUT,other_cash,65000.00
+M00044,2025-06-27,Payroll,Payroll - Jun 2025,OUT,operating_expense,1037188.73
+M00045,2025-06-05,Rent,Rent - Jun 2025,OUT,operating_expense,175000.00
+M00046,2025-06-12,Cloud services,Cloud services - Jun 2025,OUT,operating_expense,141408.91
+M00047,2025-06-18,Marketing,Marketing - Jun 2025,OUT,operating_expense,109271.37
+M00048,2025-06-16,Utilities,Utilities - Jun 2025,OUT,operating_expense,33208.18
+M00049,2025-06-24,Tax prepayment,Tax prepayment - Jun 2025,OUT,other_cash,65000.00
+M00050,2025-07-27,Payroll,Payroll - Jul 2025,OUT,operating_expense,1063736.05
+M00051,2025-07-05,Rent,Rent - Jul 2025,OUT,operating_expense,175000.00
+M00052,2025-07-12,Cloud services,Cloud services - Jul 2025,OUT,operating_expense,143477.93
+M00053,2025-07-18,Marketing,Marketing - Jul 2025,OUT,operating_expense,109381.82
+M00054,2025-07-16,Utilities,Utilities - Jul 2025,OUT,operating_expense,35033.56
+M00055,2025-07-24,Tax prepayment,Tax prepayment - Jul 2025,OUT,other_cash,65000.00
+M00056,2025-08-27,Payroll,Payroll - Aug 2025,OUT,operating_expense,1073057.42
+M00057,2025-08-05,Rent,Rent - Aug 2025,OUT,operating_expense,175000.00
+M00058,2025-08-12,Cloud services,Cloud services - Aug 2025,OUT,operating_expense,152957.19
+M00059,2025-08-18,Marketing,Marketing - Aug 2025,OUT,operating_expense,110149.98
+M00060,2025-08-16,Utilities,Utilities - Aug 2025,OUT,operating_expense,36523.30
+M00061,2025-08-24,Tax prepayment,Tax prepayment - Aug 2025,OUT,other_cash,65000.00
+M00062,2025-09-27,Payroll,Payroll - Sep 2025,OUT,operating_expense,1090209.65
+M00063,2025-09-05,Rent,Rent - Sep 2025,OUT,operating_expense,175000.00
+M00064,2025-09-12,Cloud services,Cloud services - Sep 2025,OUT,operating_expense,155106.18
+M00065,2025-09-18,Marketing,Marketing - Sep 2025,OUT,operating_expense,117319.77
+M00066,2025-09-16,Utilities,Utilities - Sep 2025,OUT,operating_expense,35802.48
+M00067,2025-09-24,Tax prepayment,Tax prepayment - Sep 2025,OUT,other_cash,65000.00
+M00068,2025-10-27,Payroll,Payroll - Oct 2025,OUT,operating_expense,1113437.67
+M00069,2025-10-05,Rent,Rent - Oct 2025,OUT,operating_expense,175000.00
+M00070,2025-10-12,Cloud services,Cloud services - Oct 2025,OUT,operating_expense,150473.42
+M00071,2025-10-18,Marketing,Marketing - Oct 2025,OUT,operating_expense,113148.38
+M00072,2025-10-16,Utilities,Utilities - Oct 2025,OUT,operating_expense,39385.53
+M00073,2025-10-24,Tax prepayment,Tax prepayment - Oct 2025,OUT,other_cash,65000.00
+M00074,2025-11-27,Payroll,Payroll - Nov 2025,OUT,operating_expense,1133741.05
+M00075,2025-11-05,Rent,Rent - Nov 2025,OUT,operating_expense,175000.00
+M00076,2025-11-12,Cloud services,Cloud services - Nov 2025,OUT,operating_expense,162664.93
+M00077,2025-11-18,Marketing,Marketing - Nov 2025,OUT,operating_expense,112701.95
+M00078,2025-11-16,Utilities,Utilities - Nov 2025,OUT,operating_expense,37872.54
+M00079,2025-11-24,Tax prepayment,Tax prepayment - Nov 2025,OUT,other_cash,65000.00
+M00080,2025-12-27,Payroll,Payroll - Dec 2025,OUT,operating_expense,1140362.29
+M00081,2025-12-05,Rent,Rent - Dec 2025,OUT,operating_expense,175000.00
+M00082,2025-12-12,Cloud services,Cloud services - Dec 2025,OUT,operating_expense,170173.43
+M00083,2025-12-18,Marketing,Marketing - Dec 2025,OUT,operating_expense,126187.09
+M00084,2025-12-16,Utilities,Utilities - Dec 2025,OUT,operating_expense,38382.25
+M00085,2025-12-24,Tax prepayment,Tax prepayment - Dec 2025,OUT,other_cash,65000.00
+M00086,2026-01-27,Payroll,Payroll - Jan 2026,OUT,operating_expense,1159831.77
+M00087,2026-01-05,Rent,Rent - Jan 2026,OUT,operating_expense,175000.00
+M00088,2026-01-12,Cloud services,Cloud services - Jan 2026,OUT,operating_expense,167500.84
+M00089,2026-01-18,Marketing,Marketing - Jan 2026,OUT,operating_expense,123736.33
+M00090,2026-01-16,Utilities,Utilities - Jan 2026,OUT,operating_expense,38363.78
+M00091,2026-01-24,Tax prepayment,Tax prepayment - Jan 2026,OUT,other_cash,65000.00
+M00092,2026-02-27,Payroll,Payroll - Feb 2026,OUT,operating_expense,1173710.46
+M00093,2026-02-05,Rent,Rent - Feb 2026,OUT,operating_expense,175000.00
+M00094,2026-02-12,Cloud services,Cloud services - Feb 2026,OUT,operating_expense,175977.74
+M00095,2026-02-18,Marketing,Marketing - Feb 2026,OUT,operating_expense,129977.67
+M00096,2026-02-16,Utilities,Utilities - Feb 2026,OUT,operating_expense,40876.75
+M00097,2026-02-24,Tax prepayment,Tax prepayment - Feb 2026,OUT,other_cash,65000.00
+M00098,2026-03-27,Payroll,Payroll - Mar 2026,OUT,operating_expense,1187970.09
+M00099,2026-03-05,Rent,Rent - Mar 2026,OUT,operating_expense,175000.00
+M00100,2026-03-12,Cloud services,Cloud services - Mar 2026,OUT,operating_expense,171205.77
+M00101,2026-03-18,Marketing,Marketing - Mar 2026,OUT,operating_expense,132538.91
+M00102,2026-03-16,Utilities,Utilities - Mar 2026,OUT,operating_expense,43211.56
+M00103,2026-03-24,Tax prepayment,Tax prepayment - Mar 2026,OUT,other_cash,65000.00
+M00104,2026-04-27,Payroll,Payroll - Apr 2026,OUT,operating_expense,1188820.69
+M00105,2026-04-05,Rent,Rent - Apr 2026,OUT,operating_expense,175000.00
+M00106,2026-04-12,Cloud services,Cloud services - Apr 2026,OUT,operating_expense,175570.90
+M00107,2026-04-18,Marketing,Marketing - Apr 2026,OUT,operating_expense,135199.09
+M00108,2026-04-16,Utilities,Utilities - Apr 2026,OUT,operating_expense,40926.11
+M00109,2026-04-24,Tax prepayment,Tax prepayment - Apr 2026,OUT,other_cash,65000.00
+M00110,2026-05-27,Payroll,Payroll - May 2026,OUT,operating_expense,1203115.89
+M00111,2026-05-05,Rent,Rent - May 2026,OUT,operating_expense,175000.00
+M00112,2026-05-12,Cloud services,Cloud services - May 2026,OUT,operating_expense,185698.75
+M00113,2026-05-18,Marketing,Marketing - May 2026,OUT,operating_expense,138892.48
+M00114,2026-05-16,Utilities,Utilities - May 2026,OUT,operating_expense,44893.83
+M00115,2026-05-24,Tax prepayment,Tax prepayment - May 2026,OUT,other_cash,65000.00
+M00116,2026-06-27,Payroll,Payroll - Jun 2026,OUT,operating_expense,1228500.44
+M00117,2026-06-05,Rent,Rent - Jun 2026,OUT,operating_expense,175000.00
+M00118,2026-06-12,Cloud services,Cloud services - Jun 2026,OUT,operating_expense,195790.99
+M00119,2026-06-18,Marketing,Marketing - Jun 2026,OUT,operating_expense,132057.03
+M00120,2026-06-16,Utilities,Utilities - Jun 2026,OUT,operating_expense,45188.50
+M00121,2026-06-24,Tax prepayment,Tax prepayment - Jun 2026,OUT,other_cash,65000.00
+M00122,2026-07-27,Payroll,Payroll - Jul 2026,OUT,operating_expense,1247789.49
+M00123,2026-07-05,Rent,Rent - Jul 2026,OUT,operating_expense,175000.00
+M00124,2026-07-12,Cloud services,Cloud services - Jul 2026,OUT,operating_expense,196886.90
+M00125,2026-07-18,Marketing,Marketing - Jul 2026,OUT,operating_expense,132781.31
+M00126,2026-07-16,Utilities,Utilities - Jul 2026,OUT,operating_expense,45762.18
+M00127,2026-07-24,Tax prepayment,Tax prepayment - Jul 2026,OUT,other_cash,65000.00
+M00128,2026-08-27,Payroll,Payroll - Aug 2026,OUT,operating_expense,1275426.45
+M00129,2026-08-05,Rent,Rent - Aug 2026,OUT,operating_expense,175000.00
+M00130,2026-08-12,Cloud services,Cloud services - Aug 2026,OUT,operating_expense,197106.23
+M00131,2026-08-18,Marketing,Marketing - Aug 2026,OUT,operating_expense,148668.64
+M00132,2026-08-16,Utilities,Utilities - Aug 2026,OUT,operating_expense,47167.97
+M00133,2026-08-24,Tax prepayment,Tax prepayment - Aug 2026,OUT,other_cash,65000.00
+M00134,2026-08-22,Loan principal repayment,Loan principal repayment - Aug 2026,OUT,financing,700000.00
+M00135,2026-08-20,Laptop fleet investment,Laptop fleet investment - Aug 2026,OUT,investing,2000000.00
+M00136,2026-09-27,Payroll,Payroll - Sep 2026,OUT,operating_expense,1279304.33
+M00137,2026-09-05,Rent,Rent - Sep 2026,OUT,operating_expense,175000.00
+M00138,2026-09-12,Cloud services,Cloud services - Sep 2026,OUT,operating_expense,199406.84
+M00139,2026-09-18,Marketing,Marketing - Sep 2026,OUT,operating_expense,146020.49
+M00140,2026-09-16,Utilities,Utilities - Sep 2026,OUT,operating_expense,49778.23
+M00141,2026-09-24,Tax prepayment,Tax prepayment - Sep 2026,OUT,other_cash,65000.00
+M00142,2026-09-22,Loan principal repayment,Loan principal repayment - Sep 2026,OUT,financing,700000.00
+M00143,2026-09-20,Infrastructure capacity expansion,Infrastructure capacity expansion - Sep 2026,OUT,investing,1600000.00
+M00144,2026-10-27,Payroll,Payroll - Oct 2026,OUT,operating_expense,1283239.49
+M00145,2026-10-05,Rent,Rent - Oct 2026,OUT,operating_expense,175000.00
+M00146,2026-10-12,Cloud services,Cloud services - Oct 2026,OUT,operating_expense,208279.20
+M00147,2026-10-18,Marketing,Marketing - Oct 2026,OUT,operating_expense,145984.83
+M00148,2026-10-16,Utilities,Utilities - Oct 2026,OUT,operating_expense,48649.63
+M00149,2026-10-24,Tax prepayment,Tax prepayment - Oct 2026,OUT,other_cash,65000.00
+M00150,2026-10-22,Loan principal repayment,Loan principal repayment - Oct 2026,OUT,financing,700000.00
+M00151,2026-10-20,Infrastructure equipment,Infrastructure equipment - Oct 2026,OUT,investing,3900000.00
